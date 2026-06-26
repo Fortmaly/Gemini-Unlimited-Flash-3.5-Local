@@ -3,7 +3,7 @@
 **Unlimited, free access to Gemini 1.5 Flash – no API keys, no bills, no limits.**
 
 [![Free](https://img.shields.io/badge/price-FREE-brightgreen)](https://github.com/yourusername/LunaAI/releases)
-[![Model](https://img.shields.io/badge/model-Gemini%201.5%20Flash-blue)](https://deepmind.google/technologies/gemini/flash/)
+[![Model](https://img.shields.io/badge/model-Gemini%203.5%20Flash-blue)](https://deepmind.google/technologies/gemini/flash/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-lightgrey)](#)
 [![Release](https://img.shields.io/github/v/release/yourusername/LunaAI?label=latest)](https://github.com/yourusername/LunaAI/releases/latest)
 
