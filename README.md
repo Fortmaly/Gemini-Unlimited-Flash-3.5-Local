@@ -1,15 +1,16 @@
 # 🌙 Project LunaAI
 
-**Unlimited, free access to Gemini 1.5 Flash – no API keys, no bills, no limits.**
+**Unlimited, free access to Gemini 3.5 Flash – no API keys, no bills, no limits.**
 
-[![Free](https://img.shields.io/badge/price-FREE-brightgreen)](https://github.com/yourusername/LunaAI/releases)
-[![Model](https://img.shields.io/badge/model-Gemini%203.5%20Flash-blue)](https://deepmind.google/technologies/gemini/flash/)
+[![Free](https://img.shields.io/badge/price-FREE-brightgreen)](https://github.com/Fortmaly/LunaAI/releases)
+[![Model](https://img.shields.io/badge/model-Gemini%203.5%20Flash-blue)](#)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-lightgrey)](#)
-[![Release](https://img.shields.io/github.com/Fortmaly/LunaAI/releases/tag/v1.0)](https://github.com/Fortmaly/LunaAI/releases/tag/v1.0)
+[![Release](https://img.shields.io/github/v/release/Fortmaly/LunaAI?label=latest)](https://github.com/Fortmaly/LunaAI/releases/latest)
+[![Download v1.0](https://img.shields.io/badge/download-v1.0-orange)](https://github.com/Fortmaly/LunaAI/releases/tag/v1.0)
 
-**LunaAI** is a lightweight desktop application that gives you unlimited access to **Google Gemini 1.5 Flash** (commonly called "3.5 Flash") – completely free. Chat as much as you want, whenever you want, without ever worrying about usage caps, token limits, or credit cards.
+**LunaAI** is a lightweight desktop application that gives you unlimited access to **Gemini 3.5 Flash** – completely free. Chat as much as you want, whenever you want, without ever worrying about usage caps, token limits, or credit cards.
 
-> 🚀 **No installation required** – just download the `.exe` and run it.
+> 🚀 **No installation required** – just download the `.exe` from [Releases](https://github.com/Fortmaly/LunaAI/releases/tag/v1.0) and run it.
 
 ---
 
@@ -17,7 +18,7 @@
 
 - 🆓 **100% Free** – No hidden costs, no subscriptions, no API keys needed.
 - ♾️ **Unlimited Usage** – Send as many messages as you like; no daily quotas.
-- ⚡ **Gemini 1.5 Flash** – Enjoy fast, high-quality responses from Google’s efficient model.
+- ⚡ **Gemini 3.5 Flash** – Lightning-fast, high-quality responses powered by Google's advanced AI.
 - 💻 **Portable Executable** – Single `.exe` file, runs on any Windows 10/11 x64 machine.
 - 🔒 **Privacy‑Focused** – Your conversations stay local; we don’t log or store your chats.
 - 🧠 **Smart & Context‑Aware** – Supports long, multi‑turn conversations with excellent context handling.
@@ -27,16 +28,16 @@
 ## 📥 Download & Installation
 
 LunaAI is **only distributed as a ready‑to‑run executable**.  
-You can find the latest version in the **[Releases](https://github.com/yourusername/LunaAI/releases)** tab.
+Grab the latest version from the **[v1.0 release](https://github.com/Fortmaly/LunaAI/releases/tag/v1.0)**:
 
 1. Go to [Releases](https://github.com/Fortmaly/LunaAI/releases/tag/v1.0)
-2. Download `LunaAI.exe` from the latest release
+2. Download `LunaAI.exe`
 3. Double‑click the file to launch – **no installation needed**
 
-> ⚠️ **Note for Windows SmartScreen**  
+> ⚠️ **Windows SmartScreen notice**  
 > Because the executable is new and unsigned, Windows may show a warning.  
 > Click *“More info”* → *“Run anyway”* to start LunaAI.  
-> We recommend uploading the file to [VirusTotal](https://www.virustotal.com) yourself if you want an extra layer of confidence.
+> You can also upload the file to [VirusTotal](https://www.virustotal.com) for an extra safety check.
 
 ---
 
@@ -44,8 +45,8 @@ You can find the latest version in the **[Releases](https://github.com/yourusern
 
 Launching LunaAI opens a simple chat window:
 
-- Type your message in the input field and press **Enter** (or click **Send**)
-- LunaAI responds instantly using Gemini 1.5 Flash
+- Type your message and press **Enter** (or click **Send**)
+- LunaAI responds instantly using **Gemini 3.5 Flash**
 - Start a new conversation with **Ctrl+N** or the **New Chat** button
 - Resize the window freely; the interface adapts to any size
 
@@ -86,15 +87,14 @@ We do not log or store any messages. Your chats are ephemeral – once you close
 ## 📄 Disclaimer
 
 LunaAI is an independent project and is **not affiliated with Google** or DeepMind.  
-“Gemini” is a trademark of Google LLC.  
-This application uses the Gemini API in compliance with Google’s terms of service.
+The application utilizes the **Gemini 3.5 Flash** model (based on Google's Gemini technology) in compliance with its terms of service.
 
 ---
 
 ## 🤝 Support & Feedback
 
 Found a bug or have a suggestion?  
-[Open an issue](https://github.com/yourusername/LunaAI/issues) – we’d love to hear from you!
+[Open an issue](https://github.com/Fortmaly/LunaAI/issues) – we’d love to hear from you!
 
 ---
 
@@ -104,5 +104,5 @@ Give us a ⭐ on GitHub and share it with friends!
 
 ---
 
-> *“Unlimited Gemini 1.5 Flash in your pocket – forever free.”*  
+> *“Unlimited Gemini 3.5 Flash in your pocket – forever free.”*  
 > — The LunaAI Team
