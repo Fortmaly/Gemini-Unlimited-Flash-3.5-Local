@@ -47,13 +47,10 @@ Launching LunaAI opens a simple chat window:
 
 - Type your message and press **Enter** (or click **Send**)
 - LunaAI responds instantly using **Gemini 3.5 Flash**
-- Start a new conversation with **Ctrl+N** or the **New Chat** button
-- Resize the window freely; the interface adapts to any size
+- Start a new conversation with the **New Chat** button
 
 No configuration, no login, just start chatting.
 
-![LunaAI Screenshot](screenshots/demo.png)  
-*(screenshot placeholder – replace with your actual image)*
 
 ---
 
@@ -72,8 +69,7 @@ Currently, only **Windows x64** is supported. A cross‑platform version may be 
 No, an internet connection is required because the AI model runs on cloud servers.
 
 ### Are my conversations private?
-We do not log or store any messages. Your chats are ephemeral – once you close the app, they are gone.
-
+We do not log or store any messages. All messages and chats are stored localy.
 ---
 
 ## 🛡️ Safety & Security
@@ -86,8 +82,8 @@ We do not log or store any messages. Your chats are ephemeral – once you close
 
 ## 📄 Disclaimer
 
-LunaAI is an independent project and is **not affiliated with Google** or DeepMind.  
-The application utilizes the **Gemini 3.5 Flash** model (based on Google's Gemini technology) in compliance with its terms of service.
+LunaAI is an independent project and is **not affiliated with Google**.  
+The application utilizes the **Gemini 3.5 Flash** model (based on Google's Gemini technology).
 
 ---
 
