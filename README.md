@@ -5,7 +5,7 @@
 [![Free](https://img.shields.io/badge/price-FREE-brightgreen)](https://github.com/yourusername/LunaAI/releases)
 [![Model](https://img.shields.io/badge/model-Gemini%203.5%20Flash-blue)](https://deepmind.google/technologies/gemini/flash/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-lightgrey)](#)
-[![Release](https://img.shields.io/github/v/release/yourusername/LunaAI?label=latest)](https://github.com/yourusername/LunaAI/releases/latest)
+[![Release](https://img.shields.io/github.com/Fortmaly/LunaAI/releases/tag/v1.0)](https://github.com/Fortmaly/LunaAI/releases/tag/v1.0)
 
 **LunaAI** is a lightweight desktop application that gives you unlimited access to **Google Gemini 1.5 Flash** (commonly called "3.5 Flash") – completely free. Chat as much as you want, whenever you want, without ever worrying about usage caps, token limits, or credit cards.
 
@@ -29,7 +29,7 @@
 LunaAI is **only distributed as a ready‑to‑run executable**.  
 You can find the latest version in the **[Releases](https://github.com/yourusername/LunaAI/releases)** tab.
 
-1. Go to [Releases](https://github.com/yourusername/LunaAI/releases)
+1. Go to [Releases](https://github.com/Fortmaly/LunaAI/releases/tag/v1.0)
 2. Download `LunaAI.exe` from the latest release
 3. Double‑click the file to launch – **no installation needed**
 
